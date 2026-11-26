@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 760" role="img" aria-labelledby="title desc">
+<title id="title">İlk pasın heyecanı</title><desc id="desc">Turkuaz havuzda, beyaz kepiyle sarı topu kaldıran sutopu oyuncusu. Etrafında su sıçramaları, arkada bir kale ve havuz çizgileri var.</desc>
+<defs>
+<linearGradient id="pool" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#48c9e1"/><stop offset=".5" stop-color="#168fca"/><stop offset="1" stop-color="#1260ac"/></linearGradient>
+<radialGradient id="light" cx=".2" cy=".1" r=".9"><stop stop-color="#d5ffff" stop-opacity=".42"/><stop offset="1" stop-color="#a1faff" stop-opacity="0"/></radialGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd0a4"/><stop offset="1" stop-color="#dc8c67"/></linearGradient>
+<linearGradient id="ball" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff58b"/><stop offset=".5" stop-color="#ffe14a"/><stop offset="1" stop-color="#e9ad20"/></linearGradient>
+<linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20456b"/><stop offset="1" stop-color="#082641"/></linearGradient>
+<pattern id="tile" width="70" height="70" patternUnits="userSpaceOnUse"><path d="M70 0H0V70" fill="none" stroke="#d2ffff" stroke-opacity=".12"/></pattern>
+<pattern id="net" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M19 0H0V19" fill="none" stroke="#edfaff" stroke-opacity=".45" stroke-width="1.5"/></pattern>
+<pattern id="grip" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#8d6519" opacity=".24"/></pattern>
+<clipPath id="ballclip"><circle cx="469" cy="190" r="61"/></clipPath>
+</defs>
+<path fill="url(#pool)" d="M0 0h700v760H0z"/><path fill="url(#tile)" d="M0 0h700v760H0z"/><path fill="url(#light)" d="M0 0h700v760H0z"/>
+<!-- Pool reflections and a distant goal -->
+<g fill="none" stroke="#a3eff4" stroke-width="2" opacity=".3"><path d="M-40 104Q87 14 223 102T475 113T754 52M-40 119Q87 29 223 117T475 128T754 67M-60 672Q101 566 255 667T563 652T760 624M-60 691Q101 585 255 686T563 671T760 643"/><path d="M-12 310Q111 265 184 309M555 335Q637 303 720 334M72 521Q104 508 133 516"/></g>
+<g transform="translate(65 59) rotate(-5)" opacity=".68"><path d="M0 90V0H235V90Z" fill="#08669d" fill-opacity=".14"/><path d="M0 90V0H235V90" fill="url(#net)" stroke="#effdff" stroke-width="8" stroke-linejoin="round"/><path d="M0 90H235" stroke="#c5f8ff" stroke-width="3"/></g>
+<path d="M655 0V760" fill="none" stroke="#075d9b" stroke-opacity=".4" stroke-width="14"/><path d="M655 0V760" fill="none" stroke="#dcf9ef" stroke-width="11" stroke-dasharray="25 9" opacity=".85"/>
+<!-- Soft submerged shadow, then ripples -->
+<ellipse cx="339" cy="515" rx="182" ry="68" fill="#063f82" opacity=".17" transform="rotate(-12 339 515)"/>
+<g fill="none" stroke="#9af2f2" stroke-width="3"><ellipse cx="333" cy="505" rx="211" ry="92" opacity=".55" transform="rotate(-12 333 505)"/><ellipse cx="333" cy="505" rx="253" ry="116" opacity=".3" transform="rotate(-12 333 505)"/><path d="M140 563Q253 617 452 548" opacity=".65"/></g>
+<!-- Reaching arm -->
+<path d="M284 385C244 385 216 413 190 448L140 484" fill="none" stroke="#bc7257" stroke-width="39" stroke-linecap="round"/>
+<path d="M282 379C243 379 215 410 191 442L140 479" fill="none" stroke="url(#skin)" stroke-width="33" stroke-linecap="round"/>
+<path d="M143 478l-28 12m29-10l-19 18m26-15l-11 20" fill="none" stroke="#f4b58b" stroke-width="8" stroke-linecap="round"/>
+<!-- Athletic torso -->
+<path d="M286 371C303 361 352 355 375 374C404 402 407 446 390 485C359 513 287 519 258 482C252 450 259 399 286 371Z" fill="url(#skin)"/>
+<path d="M278 393Q296 426 317 433Q348 426 379 390L389 408Q409 451 390 485C359 513 287 519 258 482Q254 452 265 423Z" fill="url(#suit)"/>
+<path d="M269 446Q281 477 299 487" fill="none" stroke="#487695" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+<!-- Raised throwing arm, bent at the elbow -->
+<path d="M371 387Q411 397 439 361Q460 333 463 292L469 247" fill="none" stroke="#b97255" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 380Q407 388 432 354Q451 329 454 290L463 243" fill="none" stroke="url(#skin)" stroke-width="35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M387 375Q410 372 425 349" fill="none" stroke="#ffe0b8" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<!-- Neck, face, and water polo cap -->
+<path d="M308 352l-2 31Q331 399 350 376L342 346" fill="url(#skin)"/>
+<path d="M287 305C285 271 309 253 337 259C366 264 379 288 369 316L374 326L361 330Q355 355 333 361C308 360 292 336 287 305Z" fill="url(#skin)"/>
+<path d="M286 315C264 280 280 245 313 239C348 232 377 253 379 290L358 291L349 281Q320 300 290 292Z" fill="#f8ffff"/>
+<path d="M309 243Q285 264 291 289M335 241Q311 258 313 283" fill="none" stroke="#d5ebef" stroke-width="3"/>
+<text x="298" y="277" font-family="Arial,sans-serif" font-size="29" font-weight="800" fill="#123756" transform="rotate(-10 298 277)">7</text>
+<circle cx="355" cy="295" r="20" fill="#d2eaf0" stroke="#173c5b" stroke-width="4"/><circle cx="355" cy="295" r="13" fill="#f4fcfc"/>
+<g fill="#8eb2c1"><circle cx="351" cy="290" r="2"/><circle cx="360" cy="290" r="2"/><circle cx="351" cy="299" r="2"/><circle cx="360" cy="299" r="2"/></g>
+<path d="M365 312L348 347L328 357" stroke="#f5ffff" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M338 325q7 4 13 0" stroke="#ae6853" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<!-- Textured yellow ball -->
+<circle cx="472" cy="197" r="64" fill="#07578a" opacity=".18"/><circle cx="469" cy="190" r="61" fill="url(#ball)"/>
+<g clip-path="url(#ballclip)"><path fill="url(#grip)" d="M405 125h130v130H405z"/><g fill="none" stroke="#163c60" stroke-width="5"><path d="M416 160Q464 161 512 230M448 126Q445 194 491 249M409 210Q461 174 528 174"/><path d="M500 135Q482 167 526 205"/></g><path d="M426 159Q437 144 454 142" fill="none" stroke="#fff8c3" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M456 244Q467 253 480 242M470 248l18-14" fill="none" stroke="#f6bd94" stroke-width="9" stroke-linecap="round"/>
+<!-- Foreground spray makes the athlete sit in the water -->
+<path d="M227 492Q247 477 269 494Q284 510 315 499Q337 488 359 499Q389 507 411 484Q428 475 439 486" fill="none" stroke="#c1ffff" stroke-width="9" stroke-linecap="round"/>
+<path d="M215 510Q249 531 291 521M335 521Q392 530 433 503M120 500Q139 516 167 503" fill="none" stroke="#68e3ef" stroke-width="5" stroke-linecap="round"/>
+<g fill="#dcffff"><path d="M228 469q-26-27-25-8q3 13 25 8M402 461q23-39 28-19q1 13-28 19M167 461q-17-22-20-10q0 11 20 10"/><ellipse cx="422" cy="421" rx="5" ry="9" transform="rotate(23 422 421)"/><circle cx="193" cy="435" r="4"/><circle cx="445" cy="475" r="5"/><circle cx="465" cy="443" r="3"/><circle cx="241" cy="454" r="3"/></g>
+<g fill="none" stroke="#d8ffff" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M536 233l12 5M533 135l10-7M396 134l-8-11"/></g>
+</svg>
